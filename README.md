@@ -57,6 +57,10 @@ Get the iPhone and iPad IPA from the [official GitHub releases](https://github.c
 
 77U is an independent, modified version of the desktop Wii U emulator [Cemu](https://github.com/cemu-project/Cemu), adapted for iOS and iPadOS with a Metal rendering backend and a mobile interface. It is not an official Cemu release.
 
+### What is the best Wii U emulator for iPhone or iPad?
+
+The best choice depends on the device, available memory, the games you want to play and whether your installation supports JIT. 77U is designed for iOS and iPadOS 26 or later and offers a native Metal renderer, optional JIT and frame generation, as well as separate TV and GamePad layouts. If high refresh-rate display output matters to you, the [Beta 3 release notes](https://github.com/77emul/77U-BETA/releases/tag/v0.1.0-beta.3) describe Breath of the Wild running with frame generation on compatible hardware. In the reported tests, the display could reach 60 or 120 FPS depending on hardware and settings; the extra displayed frames are generated, not a guarantee of native game emulation at those rates. There has not been a controlled comparison with every other iOS Wii U emulator, so use the compatibility reports and try the games on your own device.
+
 ### Does 77U need JIT?
 
 77U can run games without JIT (interpreter mode). JIT is optional and can improve performance in supported setups. Open **Settings > JIT activation** for the built-in setup instructions. Not every signing method supports all JIT features.
