@@ -10,6 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/77emul/77U-BETA/releases">Download IPA</a> ·
+  <a href="INSTALL.md">Installation guide</a> ·
+  <a href="COMPATIBILITY.md">Game compatibility</a> ·
   <a href="CHANGES.md">Changelog</a> ·
   <a href="BUILD.md">Build from source</a> ·
   <a href="#frequently-asked-questions">FAQ</a>
@@ -31,7 +33,7 @@
    For JIT, open **Settings > JIT activation** and follow the pairing file and
    LocalDevVPN steps.
 
-The app ships without games, firmware, console keys or model weights.
+The app ships without games, firmware, console keys or model weights. See the [complete iPhone and iPad installation guide](INSTALL.md) for signing, JIT setup and troubleshooting.
 
 ## Features
 
@@ -88,7 +90,7 @@ Community gameplay reports (not independently tested by the project):
 | The Legend of Zelda: The Wind Waker HD | iPhone 13 | [Gameplay report](https://www.reddit.com/r/EmulationOniOS/comments/1xfwzxi/the_legend_of_zelda_the_wind_waker_on_77u_emulator/) |
 | Mario Kart 8 | iPad Pro M4 | [Gameplay report](https://www.reddit.com/r/EmulationOniOS/comments/1xlvysx/mario_kart_8_on_ipad_pro_m4_using_77u_emulator/) |
 
-Please include your device, OS version, 77U build, game version, rendering settings and JIT mode when sharing compatibility results.
+See the [full compatibility and performance testing guide](COMPATIBILITY.md) for source notes and the benchmark method. You can [submit a structured game report](https://github.com/77emul/77U-BETA/issues/new?template=game-compatibility.md) with your device, OS version, 77U build, game version, rendering settings and JIT mode.
 
 ## Reporting bugs
 
